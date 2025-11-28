@@ -612,7 +612,7 @@ const Game = () => {
 				{/* Overlays */}
 				{gameState === 'menu' && (
 					<div className="absolute inset-0 bg-black/80 flex flex-col items-center justify-center z-10">
-						<h1 className="text-5xl font-bold mb-8 text-green-400">ビリヤード・ローグライク</h1>
+						<h1 className="text-5xl font-bold mb-8 text-green-400">Cue & Chaos</h1>
 						<div className="mb-8 text-xl text-yellow-300">所持チケット: {tickets}枚</div>
 						<button
 							className="px-8 py-4 bg-green-600 text-white text-xl rounded hover:bg-green-500 transition-colors mb-8"
